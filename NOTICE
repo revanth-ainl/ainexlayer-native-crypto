@@ -1,0 +1,14 @@
+ainexlayer-native-crypto
+
+This repository contains a build recipe and checks. The wheels it publishes are
+built from the following third-party sources, pinned by SHA-256 in manifest.json:
+
+- cryptography 50.0.2 (PyPI sdist), dual-licensed Apache-2.0 OR BSD-3-Clause.
+  Copyright the cryptography contributors. The wheel keeps the upstream license
+  files in its .dist-info directory.
+- OpenSSL 4.0.3 (openssl/openssl release tarball), Apache-2.0. Copyright the
+  OpenSSL Project authors. Statically linked into the cryptography wheel.
+- Rust toolchain 1.92.0 (build-time only, not redistributed).
+
+Full license texts: https://www.apache.org/licenses/LICENSE-2.0 and
+https://opensource.org/licenses/BSD-3-Clause.
